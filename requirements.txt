@@ -1,0 +1,6 @@
+# Rabioon needs NO third-party packages (Python 3.10+ standard library only).
+# Optional extras:
+#   pypdf    -> read quiz questions from text-based PDF files
+#   tzdata   -> only if your OS lacks timezone data (Windows / slim containers); Asia/Baghdad also has a built-in fallback
+# pypdf
+# tzdata
